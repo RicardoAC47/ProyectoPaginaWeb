@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Promociones</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="page-overlay">
+
+    <header>
+          <img class="header-icon left" 
+         src="https://i.pinimg.com/1200x/ee/1e/36/ee1e362ce37a3c879a1ca9514eadee3f.jpg" 
+         alt="icon">
+      <h1>Promociones</h1>
+          <img class="header-icon right" 
+         src="https://i.pinimg.com/1200x/ee/1e/36/ee1e362ce37a3c879a1ca9514eadee3f.jpg" 
+         alt="icon">
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="Menu_Comida.html">Menú comida</a>
+        <a href="platos-principales.html">Platos principales</a>
+        <a href="bebidas.html">Bebidas</a>
+        <a href="postres.html">Postres</a>
+        <a href="paquetes.html">Paquetes</a>
+        <a href="galeria.html">Galería</a>
+      </nav>
+    </header>
+
+    <main class="contenedor">
+
+      <div class="section-title"><h2>Ofertas actuales</h2></div>
+
+      <div class="grid">
+
+        <div class="card promo">
+          <h3>2x1 en Cangreburgers</h3>
+          <p>¡Solo los viernes!</p>
+        </div>
+
+        <div class="card promo">
+          <h3>Postre gratis</h3>
+          <p>En compras mayores a $150</p>
+        </div>
+
+        <div class="card promo">
+          <h3>Descuento Estudiante</h3>
+          <p>10% presentando credencial</p>
+        </div>
+
+        <div class="card promo">
+          <h3>Happy Hour</h3>
+          <p>2x1 en bebidas (15:00 - 17:00)</p>
+        </div>
+
+        <div class="card promo">
+          <h3>Combo nocturno</h3>
+          <p>Precio especial de 20:00 a 22:00</p>
+        </div>
+
+      </div>
+
+    </main>
+
+    <footer>
+      Creado por: Ricardo Alizahel • Materia: Programación Web • 2025
+    </footer>
+
+  </div>
+
+
+  <script>
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 10) {
+        document.body.classList.add("scrolled");
+    } else {
+        document.body.classList.remove("scrolled");
+    }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Platos Principales</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-overlay">
+    <header>
+          <img class="header-icon left" 
+         src="https://i.pinimg.com/1200x/ee/1e/36/ee1e362ce37a3c879a1ca9514eadee3f.jpg" 
+         alt="icon">
+      <h1>Platos Principales</h1>
+          <img class="header-icon right" 
+         src="https://i.pinimg.com/1200x/ee/1e/36/ee1e362ce37a3c879a1ca9514eadee3f.jpg" 
+         alt="icon">
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="Menu_Comida.html">Menú comida</a>
+        <a href="bebidas.html">Bebidas</a>
+        <a href="postres.html">Postres</a>
+        <a href="paquetes.html">Paquetes</a>
+        <a href="galeria.html">Galería</a>
+        <a href="promociones.html">Promociones</a>
+      </nav>
+    </header>
+
+    <main class="contenedor">
+      <div class="section-title"><h2>Platos fuertes</h2></div>
+
+      <div class="grid">
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=7b3a9c1f3a2d4f6b7c8d9e0f1a2b3c4d" alt="Cangreburger Deluxe">
+          <h3>Cangreburger Deluxe</h3>
+          <p>Doble queso, tocino y salsa secreta.</p>
+          <p class="price">$95</p>
+          <div class="cta"><button class="btn btn-primary">Ordenar</button></div>
+        </div>
+
+        <div class="card">
+          <img src="https://img.freepik.com/fotos-premium/hamburguesa-tomate-carne-tocino-lechuga-sobre-tabla-madera-fondo-negro-cerrar_307993-1198.jpg" alt="Burger del Capitán">
+          <h3>Burger del Capitán</h3>
+          <p>Extra tocino, lechuga y tomate fresco.</p>
+          <p class="price">$105</p>
+          <div class="cta"><button class="btn btn-primary">Ordenar</button></div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=5e1d6b4a8a3e5f7c9c4b2a1a1c3d4e5f" alt="Filete pescado frito">
+          <h3>Filete de Pescado Frito</h3>
+          <p>Filete dorado con limón y papas.</p>
+          <p class="price">$110</p>
+          <div class="cta"><button class="btn btn-primary">Ordenar</button></div>
+        </div>
+
+        <div class="card">
+          <img src="https://i.blogs.es/605735/sopa-20algas-20y-20setas-20chinas/450_1000.jpg" alt="Sopa de algas">
+          <h3>Sopa de Algas Especial</h3>
+          <p>Caldo reconfortante con especias marinas.</p>
+          <p class="price">$65</p>
+          <div class="cta"><button class="btn btn-primary">Ordenar</button></div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=61b3a4e8c2d5f6a7b8c9ea0d1f2b3c4d" alt="Combo Kraken">
+          <h3>Cangreburger Supreme</h3>
+          <p>Extra carne, extra queso y extra pepinillos.</p>
+          <p class="price">$185</p>
+          <div class="cta"><button class="btn btn-primary">Ordenar</button></div>
+        </div>
+
+      </div>
+    </main>
+
+    <footer>Creado por: Ricardo Alizahel • Materia: Programación Web • 2025</footer>
+  </div>
+
+  <script>
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 10) {
+        document.body.classList.add("scrolled");
+    } else {
+        document.body.classList.remove("scrolled");
+    }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Menú Comida</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-overlay">
+    <header>
+          <img class="header-icon left" 
+         src="https://i.pinimg.com/1200x/ee/1e/36/ee1e362ce37a3c879a1ca9514eadee3f.jpg" 
+         alt="icon">
+      <h1>Menú Comida</h1>
+          <img class="header-icon right" 
+         src="https://i.pinimg.com/1200x/ee/1e/36/ee1e362ce37a3c879a1ca9514eadee3f.jpg" 
+         alt="icon">
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="platos-principales.html">Platos principales</a>
+        <a href="bebidas.html">Bebidas</a>
+        <a href="postres.html">Postres</a>
+        <a href="paquetes.html">Paquetes</a>
+        <a href="galeria.html">Galería</a>
+        <a href="promociones.html">Promociones</a>
+      </nav>
+    </header>
+
+    <main class="contenedor">
+      <div class="section-title"><h2>Antojitos</h2></div>
+
+      <div class="grid">
+        <!-- Cangreburger -->
+        <div class="card">
+          <img src="https://www.gastronomistas.com/wp-content/uploads/cangreburger-restaurante-topik.jpg" alt="Cangreburger">
+          <h3>Cangreburger</h3>
+          <p>Hamburguesa clásica de Don Cangrejo.</p>
+          <p class="price">Ch: $45 • M: $60 • G: $75</p>
+          <div class="cta">
+            <button class="btn btn-primary">Ordenar</button>
+          </div>
+        </div>
+
+        <!-- Alitas de Anémona -->
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnnbbA3p30WAhqkq09AI00JKyfEdE3IrcW8A&s" alt="Alitas">
+          <h3>Alitas de Anémona</h3>
+          <p>Crocantes y jugosas.</p>
+          <p class="price">Ch: $55 • M: $70 • G: $85</p>
+          <div class="cta">
+            <button class="btn btn-primary">Ordenar</button>
+          </div>
+        </div>
+
+        <!-- Nuggets -->
+        <div class="card">
+          <img src="https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480/img/recipe/ras/Assets/9D900DB3-435D-4AE4-9375-B152D2813750/Derivates/199C60FC-C264-43A3-B822-88AA5E50E954.jpg" alt="Nuggets">
+          <h3>Nuggets de Alga</h3>
+          <p>Crocantes y perfectos para compartir.</p>
+          <p class="price">Ch: $40 • M: $55 • G: $70</p>
+          <div class="cta">
+            <button class="btn btn-primary">Ordenar</button>
+          </div>
+        </div>
+
+        <!-- Papas -->
+        <div class="card">
+          <img src="https://i.blogs.es/b88670/patatas_fritas/650_1200.jpg" alt="Papas">
+          <h3>Papas del Barco</h3>
+          <p>Especialmente sazonadas y súper crujientes.</p>
+          <p class="price">$35</p>
+          <div class="cta">
+            <button class="btn btn-primary">Ordenar</button>
+          </div>
+        </div>
+
+        <!-- Ensalada -->
+        <div class="card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwMvcrD9JOS5sGNZE90JRPLm7aUXF2Bj-5dA&s" alt="Ensalada">
+          <h3>Ensalada de Coral</h3>
+          <p>Fresca mezcla de algas y verduras del mar.</p>
+          <p class="price">$49</p>
+          <div class="cta">
+            <button class="btn btn-primary">Ordenar</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>Creado por: Ricardo Alizahel • Materia: Programación Web • 2025</footer>
+  </div>
+
+  <script>
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 10) {
+        document.body.classList.add("scrolled");
+    } else {
+        document.body.classList.remove("scrolled");
+    }
+});
+</script>
+</body>
+</html>

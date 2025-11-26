@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Krustáceo Kascarudo - Inicio</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-overlay">
+    <header>
+          <img class="header-icon left" 
+         src="https://i.pinimg.com/1200x/ee/1e/36/ee1e362ce37a3c879a1ca9514eadee3f.jpg" 
+         alt="icon">
+      <h1>Krustáceo Kascarudo</h1>
+          <img class="header-icon right" 
+         src="https://i.pinimg.com/1200x/ee/1e/36/ee1e362ce37a3c879a1ca9514eadee3f.jpg" 
+         alt="icon">
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="Menu_Comida.html">Menú comida</a>
+        <a href="platos-principales.html">Platos principales</a>
+        <a href="bebidas.html">Bebidas</a>
+        <a href="postres.html">Postres</a>
+        <a href="paquetes.html">Paquetes</a>
+        <a href="galeria.html">Galería</a>
+        <a href="promociones.html">Promociones</a>
+      </nav>
+    </header>
+
+    <main class="contenedor">
+      <div class="section-title"><h2>¡Bienvenido al Krustáceo Kascarudo!</h2></div>
+
+      <div style="display:flex; gap:18px; flex-wrap:wrap; align-items:center;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/The_Krusty_Krab.png/330px-The_Krusty_Krab.png" alt="Hero" style="width:320px;border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,0.12);">
+        <div style="max-width:520px;">
+          <p>Prueba la legendaria <strong>Cangreburger</strong>, papas crujientes y malteadas de coral. Navega por el menú y descubre nuestras promociones.</p>
+          <p>Este proyecto es una práctica de Programación Web — usa la navegación para ver secciones y editar contenidos.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer>Creado por: Ricardo Alizahel • Materia: Programación Web • 2025</footer>
+  </div>
+
+  
+  <script>
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 10) {
+        document.body.classList.add("scrolled");
+    } else {
+        document.body.classList.remove("scrolled");
+    }
+});
+</script>
+</body>
+</html>

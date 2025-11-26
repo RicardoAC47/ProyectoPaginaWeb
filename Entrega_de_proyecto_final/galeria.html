@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+      <img class="header-icon left" 
+         src="https://i.pinimg.com/1200x/ee/1e/36/ee1e362ce37a3c879a1ca9514eadee3f.jpg" 
+         alt="icon">
+  <title>Galería</title>
+      <img class="header-icon right" 
+         src="https://i.pinimg.com/1200x/ee/1e/36/ee1e362ce37a3c879a1ca9514eadee3f.jpg" 
+         alt="icon">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* Ajuste exclusivo para la galería */
+    .galeria-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    /* Para pantallas pequeñas */
+    @media (max-width: 800px) {
+      .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 500px) {
+      .galeria-grid {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+  </style>
+
+</head>
+<body>
+  <div class="page-overlay">
+
+    <header>
+      <h1>Galería</h1>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="Menu_Comida.html">Menú comida</a>
+        <a href="platos-principales.html">Platos principales</a>
+        <a href="bebidas.html">Bebidas</a>
+        <a href="postres.html">Postres</a>
+        <a href="paquetes.html">Paquetes</a>
+        <a href="promociones.html">Promociones</a>
+      </nav>
+    </header>
+
+    <main class="contenedor">
+
+      <div class="section-title"><h2>Imágenes del Krustáceo y el menú</h2></div>
+
+      <!-- Galería en orden: 3 arriba + 2 abajo -->
+      <div class="galeria-grid">
+
+        <div><img class="galeria-img" src="https://upload.wikimedia.org/wikipedia/commons/2/25/The_Krusty_Krab.png" alt="Galería 1"></div>
+
+        <div><img class="galeria-img" src="https://acdn-us.mitiendanube.com/stores/002/501/375/products/img_9334-72343b77f986b56e5417536652674966-480-0.webp" alt="Galería 2"></div>
+
+        <div><img class="galeria-img" src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=9deec1b1c1aad2ca2a3a1f2f8c6e4f5b" alt="Galería 3"></div>
+
+        <div><img class="galeria-img" src="https://media.istockphoto.com/id/1324511219/es/foto/combo-de-hamburguesas-con-vaso-de-paja-para-bebidas-para-llevar-y-papas-fritas-desechables-en.jpg?s=612x612&w=0&k=20&c=FBbtJgyNmkv-t_sIbzSKS56ougBlgYK8VhPA_zOTdOU=" alt="Galería 4"></div>
+
+        <div><img class="galeria-img" src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=61b3a4e8c2d5f6a7b8c9ea0d1f2b3c4d" alt="Galería 5"></div>
+
+      </div>
+
+    </main>
+
+    <footer>Creado por: Ricardo Alizahel • Materia: Programación Web • 2025</footer>
+
+  </div>
+
+  <script>
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 10) {
+        document.body.classList.add("scrolled");
+    } else {
+        document.body.classList.remove("scrolled");
+    }
+});
+</script>
+</body>
+</html>
